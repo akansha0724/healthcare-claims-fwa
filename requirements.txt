@@ -1,0 +1,7 @@
+pandas>=2.2
+numpy>=1.26
+scikit-learn>=1.5
+matplotlib>=3.9
+# only needed to run the optional SQL layer:
+SQLAlchemy>=2.0
+PyMySQL>=1.1

@@ -1,0 +1,81 @@
+﻿+------------+---------+------------+
+| wtd_markup | n_lines | facilities |
++------------+---------+------------+
+|       3.33 |  111155 |        204 |
++------------+---------+------------+
++------+----------------------------------------------------------------------+------------+------------+
+| pfi  | facility_name                                                        | discharges | wtd_markup |
++------+----------------------------------------------------------------------+------------+------------+
+|  527 | Mount Sinai South Nassau                                             |      20719 |       6.49 |
+| 1324 | Mount Sinai Brooklyn                                                 |       7454 |       6.29 |
+|  990 | HealthAlliance Hospital Broadway Campus                              |       5602 |       6.03 |
+| 1139 | Westchester Medical Center                                           |      22702 |       5.77 |
+| 3058 | Montefiore Med Center - Jack D Weiler Hosp of A Einstein College Div |      24246 |       5.58 |
+|  563 | St. Francis Hospital & Heart Center                                  |      19579 |       5.55 |
+| 1638 | Long Island Jewish Forest Hills                                      |      14648 |       5.55 |
+|  541 | North Shore University Hospital                                      |      49287 |       5.52 |
+|  885 | Long Island Community Hospital                                       |       7955 |       5.51 |
+|  550 | Syosset Hospital                                                     |       3484 |       5.50 |
+| 1169 | Montefiore Medical Center - Henry & Lucy Moses Div                   |      36039 |       5.38 |
+| 1288 | Brooklyn Hospital Center - Downtown Campus                           |      11931 |       5.32 |
+|  180 | Mid-Hudson Valley Division of Westchester Medical Center             |       7757 |       5.30 |
+|  925 | Good Samaritan Hospital Medical Center                               |      24739 |       5.25 |
+|  704 | St Anthony Community Hospital                                        |       1991 |       5.15 |
++------+----------------------------------------------------------------------+------------+------------+
++--------------+---------------+-----------------+------------+
+| apr_drg_code | severity_code | peer_facilities | avg_markup |
++--------------+---------------+-----------------+------------+
+|          692 |             2 |              15 |       5.32 |
+|          609 |             3 |              16 |       4.74 |
+|          591 |             2 |              13 |       4.71 |
+|          611 |             1 |              26 |       4.61 |
+|           56 |             1 |              23 |       4.56 |
+|          589 |             4 |              37 |       4.56 |
+|          603 |             2 |              19 |       4.55 |
+|          588 |             4 |              27 |       4.49 |
+|          692 |             3 |              19 |       4.48 |
+|          930 |             1 |              27 |       4.48 |
+|           52 |             1 |             112 |       4.46 |
+|          510 |             3 |              10 |       4.46 |
+|          609 |             4 |              21 |       4.46 |
+|          589 |             2 |              16 |       4.42 |
+|          630 |             2 |              10 |       4.42 |
++--------------+---------------+-----------------+------------+
++------+----------------------------------------------------------------------+---------------+-----------------+
+| pfi  | facility_name                                                        | lines_2x_peer | excess_charge_m |
++------+----------------------------------------------------------------------+---------------+-----------------+
+| 1139 | Westchester Medical Center                                           |           877 |          3020.7 |
+| 1463 | NYU Langone Hospitals                                                |           418 |          2357.3 |
+| 1464 | New York-Presbyterian Hospital - Columbia Presbyterian Center        |           273 |          1702.7 |
+| 1458 | New York-Presbyterian Hospital - New York Weill Cornell Center       |           394 |          1479.8 |
+| 1169 | Montefiore Medical Center - Henry & Lucy Moses Div                   |           310 |          1149.7 |
+|  511 | NYU Langone Hospital-Long Island                                     |           315 |          1103.9 |
+| 1456 | Mount Sinai Hospital                                                 |           213 |           772.6 |
+| 3058 | Montefiore Med Center - Jack D Weiler Hosp of A Einstein College Div |           225 |           700.6 |
+|  541 | North Shore University Hospital                                      |           215 |           647.3 |
+| 1630 | Long Island Jewish Medical Center                                    |           204 |           585.8 |
+| 1304 | NYU Langone Hospital-Brooklyn                                        |           223 |           427.4 |
+| 1446 | NYU Langone Orthopedic Hospital                                      |           141 |           410.7 |
+| 1168 | Montefiore Medical Center-Wakefield Hospital                         |           225 |           362.8 |
+|  779 | Good Samaritan Hospital of Suffern                                   |           275 |           361.9 |
+|  180 | Mid-Hudson Valley Division of Westchester Medical Center             |           382 |           346.4 |
++------+----------------------------------------------------------------------+---------------+-----------------+
++------+---------------------------------------------------------------+------------+------------+
+| pfi  | facility_name                                                 | discharges | pct_severe |
++------+---------------------------------------------------------------+------------+------------+
+| 1486 | Henry J. Carter Specialty Hospital                            |        565 |       92.7 |
+|  292 | Sisters of Charity Hospital - St. Joseph Campus               |       1165 |       71.7 |
+| 1453 | Memorial Hospital for Cancer and Allied Diseases              |      23178 |       60.0 |
+|  885 | Long Island Community Hospital                                |       7955 |       52.8 |
+|  870 | St. James Hospital                                            |        874 |       52.4 |
+| 1324 | Mount Sinai Brooklyn                                          |       7454 |       50.3 |
+| 1639 | Mount Sinai Hospital - Mount Sinai Hospital of Queens         |       7845 |       48.1 |
+| 1293 | New York Community Hospital of Brooklyn, Inc                  |       5259 |       47.6 |
+|  490 | Glen Cove Hospital                                            |       4902 |       45.7 |
+|  207 | Buffalo General Medical Center                                |      22605 |       45.0 |
+| 1175 | Calvary Hospital Inc                                          |       2667 |       45.0 |
+|  552 | Plainview Hospital                                            |       7556 |       44.8 |
+|   58 | United Health Services Hospitals Inc. - Wilson Medical Center |      12782 |       43.7 |
+|  267 | Kenmore Mercy Hospital                                        |       5493 |       43.6 |
+|   85 | Auburn Community Hospital                                     |       5210 |       42.9 |
++------+---------------------------------------------------------------+------------+------------+

@@ -1,0 +1,201 @@
+pfi,facility_name,discharges,median_markup,wz_markup,severity_index,excess_charge_usd,iso_score,priority
+1139,Westchester Medical Center,22566,5.631,1.26,-0.025,3479166879.35,0.541,P1 - both detectors
+527,Mount Sinai South Nassau,20719,6.864,1.635,-0.014,929218051.282,0.706,P1 - both detectors
+1324,Mount Sinai Brooklyn,7454,6.465,1.566,0.028,444971374.891,0.558,P1 - both detectors
+885,Long Island Community Hospital,7955,5.757,1.328,0.036,205232043.825,0.565,P1 - both detectors
+990,HealthAlliance Hospital Broadway Campus,5602,7.056,1.436,-0.044,189364656.433,0.566,P1 - both detectors
+704,St Anthony Community Hospital,1991,6.261,1.36,-0.023,69237335.383,0.636,P1 - both detectors
+1169,Montefiore Medical Center - Henry & Lucy Moses Div,35901,5.447,1.166,0.016,2631089491.875,0.467,P2 - one detector
+541,North Shore University Hospital,49246,5.79,1.245,0.001,2546514703.156,0.503,P2 - one detector
+1630,Long Island Jewish Medical Center,40468,5.612,1.231,-0.022,1947094996.945,0.524,P2 - one detector
+3058,Montefiore Med Center - Jack D Weiler Hosp of A Einstein College Div,24241,5.796,1.267,0.043,1520216717.886,0.485,P2 - one detector
+1168,Montefiore Medical Center-Wakefield Hospital,14826,5.761,1.192,0.017,862796603.423,0.45,P2 - one detector
+563,St. Francis Hospital & Heart Center,19579,5.349,1.273,-0.032,855641891.609,0.436,P2 - one detector
+779,Good Samaritan Hospital of Suffern,17126,5.472,1.327,-0.029,719828069.002,0.506,P2 - one detector
+925,Good Samaritan Hospital Medical Center,24737,5.389,1.172,-0.032,661669544.646,0.441,P2 - one detector
+180,Mid-Hudson Valley Division of Westchester Medical Center,7756,5.536,1.159,-0.021,561845111.562,0.433,P2 - one detector
+1446,NYU Langone Orthopedic Hospital,3930,3.404,1.103,0.002,489006739.254,0.431,P2 - one detector
+1638,Long Island Jewish Forest Hills,14648,6.023,1.271,-0.032,407233631.082,0.463,P2 - one detector
+1288,Brooklyn Hospital Center - Downtown Campus,11927,5.589,1.184,-0.056,364467964.286,0.447,P2 - one detector
+518,Long Island Jewish Valley Stream,9150,5.479,1.139,-0.017,338785438.84,0.424,P2 - one detector
+550,Syosset Hospital,3484,6.044,1.326,-0.056,90200944.022,0.511,P2 - one detector
+1738,Richmond University Medical Center,13463,3.1,0.126,-0.004,53788806.773,0.613,P2 - one detector
+968,Garnet Health Medical Center - Catskills - G. Hermann Site,69,1.891,-0.798,-0.324,3946620.226,0.604,P2 - one detector
+170,Margaretville Hospital,86,1.901,-0.94,-0.294,106120.818,0.565,P2 - one detector
+1002,Ellenville Regional Hospital,128,1.591,-1.05,-0.316,-2294152.515,0.565,P2 - one detector
+165,O'Connor Hospital,110,0.649,-2.589,-0.252,-2444143.081,0.642,P2 - one detector
+377,"River Hospital, Inc.",96,0.394,-3.977,-0.034,-3608487.853,0.707,P2 - one detector
+873,Ira Davenport Memorial Hospital,253,4.784,0.946,-0.129,-4416624.414,0.571,P2 - one detector
+303,The University of Vermont Health Network - Elizabethtown Community Hospital,305,1.112,-1.905,-0.304,-4429556.281,0.586,P2 - one detector
+111,Westfield Memorial Hospital Inc,189,2.571,-0.218,-0.241,-4669954.526,0.548,P2 - one detector
+858,Schuyler Hospital,263,1.216,-1.777,-0.224,-5838629.827,0.544,P2 - one detector
+379,Carthage Area Hospital Inc,1165,0.959,-2.422,-0.112,-12309071.372,0.549,P2 - one detector
+330,Nathan Littauer Hospital,2430,5.19,0.791,-0.015,-42990374.069,0.593,P2 - one detector
+756,Samaritan Hospital,9243,4.034,0.544,0.03,-195626950.328,0.574,P2 - one detector
+1178,BronxCare Hospital Center,21556,0.766,-2.682,-0.034,-408833718.188,0.585,P2 - one detector
+1463,NYU Langone Hospitals,42991,3.993,0.65,0.09,3919073091.797,0.486,clear
+1464,New York-Presbyterian Hospital - Columbia Presbyterian Center,41413,3.553,0.455,0.041,3183364484.049,0.426,clear
+1458,New York-Presbyterian Hospital - New York Weill Cornell Center,42159,3.178,0.567,0.008,2826535030.768,0.432,clear
+511,NYU Langone Hospital-Long Island,35334,4.07,0.596,0.12,2444369643.304,0.506,clear
+1456,Mount Sinai Hospital,49616,3.775,0.6,0.048,2380260944.077,0.455,clear
+1304,NYU Langone Hospital-Brooklyn,25852,3.718,0.449,0.086,1395830407.144,0.453,clear
+245,Stony Brook University Hospital,36004,3.371,0.24,0.042,1362361030.408,0.427,clear
+1450,Lenox Hill Hospital,32579,4.797,1.034,-0.042,1076590847.38,0.516,clear
+1466,Mount Sinai West,22887,4.363,0.819,-0.002,863731442.774,0.49,clear
+1305,Maimonides Medical Center,36365,3.683,0.598,-0.019,816663159.645,0.418,clear
+1469,Mount Sinai Morningside,15443,4.324,0.64,0.025,720588611.036,0.394,clear
+1453,Memorial Hospital for Cancer and Allied Diseases,23156,2.57,-0.399,0.155,680076719.539,0.534,clear
+635,University Hospital SUNY Health Science Center,22949,3.902,0.481,0.025,644834231.627,0.394,clear
+3975,New York Presbyterian Hospital - Allen Hospital,11807,3.979,0.772,0.003,591775399.118,0.384,clear
+924,South Shore University Hospital,23381,4.931,0.94,-0.011,568529803.165,0.423,clear
+1122,New York - Presbyterian Hospital,10963,3.973,0.694,-0.015,515030646.038,0.377,clear
+1637,New York - Presbyterian/Queens,28309,3.931,0.681,0.023,481518620.342,0.503,clear
+3376,Cohen Children's Medical Center,16812,5.452,0.984,-0.044,476093608.919,0.512,clear
+1437,New York-Presbyterian/Lower Manhattan Hospital,8926,3.701,0.737,-0.005,434192936.284,0.386,clear
+1439,Mount Sinai Beth Israel,11448,4.302,0.593,0.018,400835983.635,0.387,clear
+1438,Bellevue Hospital Center,26507,1.739,-1.094,-0.002,400048635.443,0.434,clear
+1740,Staten Island University Hosp-North,29387,3.828,0.316,-0.012,395692290.48,0.406,clear
+1301,Kings County Hospital Center,18378,1.385,-1.479,0.0,391033374.223,0.449,clear
+1447,Hospital for Special Surgery,12386,2.585,-0.164,-0.037,354858591.543,0.376,clear
+1306,New York - Presbyterian Brooklyn Methodist Hospital,29460,3.552,0.383,0.02,315772376.708,0.402,clear
+1047,New York-Presbyterian Westchester Behavioral Health Center,3775,3.911,0.709,0.043,286232253.644,0.423,clear
+513,Mercy Hospital,10459,5.003,0.922,-0.041,258561371.814,0.408,clear
+1294,Coney Island Hospital,12156,2.188,-0.558,0.014,250253131.678,0.377,clear
+776,Montefiore Nyack,11583,4.698,0.856,0.02,248239167.398,0.403,clear
+490,Glen Cove Hospital,4902,3.47,0.467,0.006,244254117.623,0.381,clear
+1626,Elmhurst Hospital Center,18061,2.151,-0.602,-0.017,244013362.862,0.385,clear
+694,St Luke's Cornwall Hospital/Newburgh,9987,4.709,0.829,-0.035,240442268.396,0.395,clear
+1045,White Plains Hospital Center,21117,4.097,0.597,-0.033,231442380.789,0.396,clear
+1165,Jacobi Medical Center,19956,1.685,-1.128,-0.001,197634384.366,0.412,clear
+943,St Catherine of Siena Hospital,10649,5.06,0.944,-0.003,190313978.808,0.412,clear
+913,Huntington Hospital,19793,3.831,0.356,0.004,148136316.59,0.386,clear
+938,Peconic Bay Medical Center,9244,4.671,0.615,-0.046,138588009.693,0.399,clear
+895,John T Mather Memorial Hospital of Port Jefferson New York Inc,8304,4.249,0.63,0.03,134265844.412,0.391,clear
+1692,Woodhull Medical & Mental Health Center,8965,1.467,-1.249,0.018,133285310.711,0.43,clear
+628,UPSTATE University Hospital at Community General,10187,3.95,0.566,-0.023,129745866.157,0.375,clear
+1138,Blythedale Children's Hospital,391,3.569,0.417,0.01,126909113.775,0.486,clear
+699,Garnet Health Medical Center,20562,3.723,0.492,0.023,120678626.673,0.388,clear
+896,St. Charles Hospital,10928,4.917,0.91,-0.056,118822877.676,0.409,clear
+708,Bon Secours Community Hospital,3236,3.974,0.605,-0.029,115853311.444,0.4,clear
+1129,Phelps Hospital,7203,2.925,-0.291,0.017,112114428.536,0.377,clear
+528,Nassau University Medical Center,17135,2.866,-0.092,-0.091,110618722.633,0.42,clear
+552,Plainview Hospital,7556,3.225,0.219,-0.001,100370724.393,0.371,clear
+551,St. Joseph Hospital,5638,4.679,0.884,-0.064,98762027.226,0.419,clear
+1633,Queens Hospital Center,12289,2.237,-0.491,0.007,92360646.379,0.373,clear
+889,Stony Brook Southampton Hospital,4675,3.631,0.395,-0.034,78855851.059,0.386,clear
+1186,North Central Bronx Hospital,7655,1.685,-1.029,-0.043,77523268.487,0.396,clear
+216,Roswell Park Cancer Institute,4996,3.578,0.326,-0.054,74919804.723,0.386,clear
+1486,Henry J. Carter Specialty Hospital,565,1.781,-1.106,0.067,74101212.698,0.494,clear
+1635,St Johns Episcopal Hospital So Shore,6545,3.454,0.129,-0.004,72890674.518,0.377,clear
+1445,Harlem Hospital Center,9953,1.303,-1.658,-0.001,72541835.289,0.45,clear
+1737,Staten Island University Hospital Prince's Bay,7091,4.053,0.426,-0.1,61291581.536,0.431,clear
+1454,Metropolitan Hospital Center,7668,1.109,-1.826,-0.0,51229834.817,0.478,clear
+891,Stony Brook Eastern Long Island Hospital,1735,3.443,0.611,-0.117,50421388.156,0.454,clear
+775,Helen Hayes Hospital,1529,1.419,-1.533,-0.081,46143368.676,0.453,clear
+1072,Montefiore New Rochelle Hospital,5723,3.144,-0.058,-0.022,44886620.383,0.375,clear
+1315,Kingsbrook Jewish Medical Center,3361,3.111,-0.037,-0.121,43719696.313,0.424,clear
+1098,St. Joseph's Medical Center,2970,1.857,-0.884,-0.121,42615591.628,0.417,clear
+1172,Lincoln Medical & Mental Health Center,18038,1.565,-1.281,-0.024,36729353.678,0.426,clear
+1039,NewYork-Presbyterian/Hudson Valley Hospital,8082,2.95,-0.129,0.006,36344073.427,0.368,clear
+1175,Calvary Hospital Inc,2667,1.796,-1.165,-0.111,29495298.666,0.417,clear
+1046,Winifred Masterson Burke Rehabilitation Hospital,2581,2.127,-0.735,-0.052,27794660.201,0.387,clear
+1061,Montefiore Mount Vernon Hospital,1746,2.792,0.152,-0.138,22884401.567,0.455,clear
+1639,Mount Sinai Hospital - Mount Sinai Hospital of Queens,7845,4.024,0.586,0.042,22299018.399,0.397,clear
+1097,SJRH - St Johns Division,8485,2.944,0.019,-0.048,19155003.856,0.377,clear
+971,Garnet Health Medical Center - Catskills,4299,4.482,0.516,0.003,18554742.912,0.409,clear
+1460,New York Eye and Ear Infirmary of Mount Sinai,456,4.431,0.713,-0.101,18343123.58,0.511,clear
+135,The University of Vermont Health Network - Champlain Valley Physicians Hosp,9625,2.968,0.012,0.007,12044884.417,0.369,clear
+818,Saratoga Hospital,10876,4.397,0.678,-0.02,2465873.228,0.384,clear
+755,Samaritan Hospital - St. Mary's Campus,284,1.872,-0.87,-0.067,1315907.834,0.447,clear
+10355,David H. Koch Center For Cancer Care,980,2.49,-0.478,-0.204,191306.7,0.474,clear
+174,Delaware Valley Hospital Inc,162,2.099,-0.897,-0.138,-1471619.634,0.49,clear
+1124,SJRH - Dobbs Ferry Pavillion,558,3.316,-0.072,-0.148,-2744024.211,0.489,clear
+340,United Memorial Medical Center Bank Street Campus,279,2.807,-0.275,-0.033,-3110291.295,0.466,clear
+9059,Crouse Hospital - Commonwealth Division,375,1.681,-1.095,0.009,-3830186.756,0.455,clear
+482,St. Mary's Healthcare - Amsterdam Memorial Campus,127,1.431,-1.529,-0.001,-3943255.118,0.522,clear
+9431,St. Peter's Addiction Recovery Center,419,2.048,-0.805,-0.028,-5351532.639,0.432,clear
+1158,Soldiers and Sailors Memorial Hospital of Yates County,297,2.054,-0.797,-0.151,-5792163.215,0.462,clear
+412,Unity Specialty Hospital,449,1.393,-1.098,-0.007,-6635457.601,0.459,clear
+128,Chenango Memorial Hospital Inc,1225,3.511,0.106,-0.057,-9194371.374,0.43,clear
+848,Ellis Hospital - Bellevue Woman's Care Center Division,4129,1.694,-0.589,-0.042,-9692276.426,0.392,clear
+1117,Northern Westchester Hospital,10285,2.295,-0.416,-0.039,-9917124.203,0.374,clear
+812,Gouverneur Hospital,522,1.655,-1.407,-0.104,-9920209.915,0.459,clear
+718,Medina Memorial Hospital,307,1.499,-1.209,-0.061,-9931262.588,0.454,clear
+565,Eastern Niagara Hospital - Lockport Division,950,2.626,-0.162,-0.106,-10816147.095,0.43,clear
+10216,Cobleskill Regional Hospital,483,1.174,-1.736,-0.202,-11425980.891,0.524,clear
+362,Little Falls Hospital,591,1.631,-1.076,-0.26,-11482164.925,0.507,clear
+831,Sunnyview Hospital and Rehabilitation Center,2034,2.205,-0.665,0.083,-12122448.842,0.458,clear
+383,Lewis County General Hospital,1291,2.317,-0.787,-0.063,-12255770.702,0.405,clear
+118,St. Joseph's Hospital,1080,3.244,0.243,-0.078,-13786764.191,0.432,clear
+208,John R. Oishei Children's Hospital,11980,2.218,-0.415,-0.017,-19262108.025,0.371,clear
+280,Bertrand Chaffee Hospital,842,2.174,-0.635,-0.219,-20140119.436,0.485,clear
+804,Massena Hospital,1093,1.77,-1.275,-0.176,-20404550.923,0.467,clear
+1320,University Hospital of Brooklyn,7609,1.489,-1.4,-0.018,-20810137.187,0.42,clear
+325,The University of Vermont Health Network - Alice Hyde Medical Center,1091,2.754,-0.052,-0.047,-21581391.87,0.411,clear
+401,Community Memorial Hospital Inc,956,1.541,-1.217,-0.126,-27695373.832,0.442,clear
+870,St. James Hospital,874,1.83,-1.023,-0.05,-28180600.789,0.414,clear
+1133,St. Joseph's MC-St. Vincent's Westchester Division,2715,2.19,-0.435,-0.063,-28398768.738,0.385,clear
+292,Sisters of Charity Hospital - St. Joseph Campus,1165,2.261,-0.56,0.0,-29950831.6,0.409,clear
+1309,Interfaith Medical Center,6431,2.104,-0.416,-0.045,-30559376.288,0.375,clear
+12,Lakeview Center for Mental Health and Wellness,1284,1.967,-0.607,-0.05,-31023618.423,0.402,clear
+739,A.O. Fox Memorial Hospital,1532,1.697,-1.175,-0.116,-32525021.771,0.425,clear
+98,"Brooks-TLC Hospital System, Inc.",1818,1.894,-1.088,-0.099,-34388794.543,0.417,clear
+324,Adirondack Medical Center-Saranac Lake Site,2309,1.902,-0.857,0.005,-39801495.386,0.402,clear
+39,Memorial Hosp of Wm F & Gertrude F Jones A/K/A Jones Memorial Hosp,2031,2.797,-0.229,-0.028,-43634162.95,0.389,clear
+589,"Rome Memorial Hospital, Inc",3801,3.018,-0.129,-0.06,-44133737.31,0.385,clear
+1153,Wyoming County Community Hospital,2086,1.758,-0.813,-0.062,-46733376.412,0.4,clear
+393,Nicholas H. Noyes Memorial Hospital,2400,3.553,0.507,-0.089,-54006419.934,0.424,clear
+397,Oneida Health Hospital,3231,2.073,-0.759,-0.062,-56389720.016,0.386,clear
+866,Corning Hospital,4578,2.968,-0.021,-0.023,-56961434.913,0.376,clear
+1176,SBH Health System,13873,3.116,0.048,-0.028,-57340036.323,0.376,clear
+798,Claxton-Hepburn Medical Center,2841,2.453,-0.557,-0.072,-57704610.955,0.391,clear
+1318,Wyckoff Heights Medical Center,11596,2.699,-0.065,-0.07,-58394150.661,0.393,clear
+146,Columbia Memorial Hospital,3331,2.586,-0.346,0.02,-60604621.381,0.387,clear
+1164,BronxCare Hospital Center,4036,1.039,-1.555,-0.028,-64488939.526,0.466,clear
+1293,"New York Community Hospital of Brooklyn, Inc",5259,2.062,-1.043,-0.028,-66051019.591,0.389,clear
+676,Clifton Springs Hospital and Clinic,2699,2.59,-0.193,-0.056,-67422793.05,0.386,clear
+598,St Elizabeth Medical Center,8493,3.887,0.483,-0.041,-68730992.959,0.383,clear
+752,Putnam Hospital,4325,2.425,-0.615,0.052,-70119752.244,0.411,clear
+484,St. Mary's Healthcare,3659,2.386,-0.585,-0.031,-70361156.7,0.371,clear
+42,United Health Services Hospitals Inc. - Binghamton General Hospital,3539,2.443,-0.643,0.033,-71155176.691,0.399,clear
+1099,SJRH - Park Care Pavilion,5932,3.572,0.314,-0.054,-73099974.946,0.383,clear
+158,Guthrie Cortland Medical Center,3589,2.414,-0.615,-0.027,-76417553.785,0.372,clear
+192,Northern Dutchess Hospital,5789,2.849,-0.485,-0.018,-76935833.701,0.375,clear
+727,Oswego Hospital,3640,2.357,-0.703,-0.018,-81201415.793,0.38,clear
+815,Canton-Potsdam Hospital,5088,2.386,-0.383,-0.025,-82285339.096,0.368,clear
+671,Geneva General Hospital,2970,1.726,-1.082,-0.039,-86738152.734,0.392,clear
+574,Niagara Falls Memorial Medical Center,4200,1.923,-0.765,-0.122,-94892559.365,0.423,clear
+583,Mount St. Mary's Hospital and Health Center,4500,1.246,-1.697,-0.058,-102869754.926,0.462,clear
+367,Samaritan Medical Center,9572,3.347,-0.152,-0.051,-103657469.082,0.386,clear
+339,United Memorial Medical Center North Street Campus,4233,2.56,-0.583,-0.024,-104381599.291,0.374,clear
+599,Faxton-St Lukes Healthcare St Lukes Division,11876,3.873,0.359,-0.039,-105159194.393,0.383,clear
+85,Auburn Community Hospital,5210,3.483,0.407,0.047,-106382562.212,0.405,clear
+829,Ellis Hospital,10676,3.413,0.195,0.004,-106766046.542,0.37,clear
+1028,Newark-Wayne Community Hospital,5126,2.723,-0.205,-0.046,-107174660.517,0.372,clear
+1286,Brookdale Hospital Medical Center,12229,1.961,-0.914,0.025,-110463505.213,0.405,clear
+267,Kenmore Mercy Hospital,5493,2.705,-0.272,-0.007,-131288048.794,0.369,clear
+116,Arnot Ogden Medical Center,8286,2.581,-0.446,-0.04,-140779020.328,0.368,clear
+103,UPMC Chautauqua at WCA,5971,2.153,-0.883,-0.001,-143996379.299,0.383,clear
+43,Our Lady of Lourdes Memorial Hospital,10183,2.673,-0.298,-0.007,-155151614.248,0.368,clear
+1005,Glens Falls Hospital,11571,2.592,-0.393,-0.0,-156900607.244,0.366,clear
+66,Olean General Hospital,6224,2.623,-0.291,-0.025,-157431052.106,0.365,clear
+977,Cayuga Medical Center at Ithaca,6682,1.732,-1.173,-0.031,-162813403.503,0.395,clear
+678,F.F. Thompson Hospital,6005,2.63,-0.503,-0.005,-166289454.088,0.371,clear
+1628,Flushing Hospital Medical Center,11443,1.521,-0.732,-0.008,-179694620.754,0.41,clear
+218,Sisters of Charity Hospital,12425,2.248,-0.462,0.012,-217535260.861,0.373,clear
+746,Mary Imogene Bassett Hospital,9748,1.802,-1.076,0.013,-252082586.833,0.397,clear
+1,Albany Medical Center Hospital,36412,3.48,0.262,0.014,-279904611.475,0.409,clear
+181,Vassar Brothers Medical Center,21163,3.071,-0.025,0.019,-291577988.443,0.393,clear
+3067,Millard Fillmore Suburban Hospital,17927,2.717,-0.179,0.011,-299504190.824,0.379,clear
+1629,Jamaica Hospital Medical Center,15315,2.154,-0.61,0.016,-301677024.602,0.389,clear
+210,Erie County Medical Center,17542,1.813,-1.014,0.013,-314574785.775,0.41,clear
+58,United Health Services Hospitals Inc. - Wilson Medical Center,12779,2.571,-0.417,0.061,-314812759.021,0.408,clear
+409,Highland Hospital,18483,3.103,0.028,-0.029,-371345352.042,0.382,clear
+207,Buffalo General Medical Center,22597,2.753,-0.281,0.02,-407436262.895,0.394,clear
+5,St. Peter's Hospital,25937,3.23,0.187,0.005,-426044259.471,0.395,clear
+213,Mercy Hospital of Buffalo,16245,2.375,-0.484,0.017,-427034058.099,0.382,clear
+471,The Unity Hospital of Rochester,18325,1.907,-0.883,-0.006,-443768363.32,0.4,clear
+636,Crouse Hospital,20742,2.37,-0.474,-0.019,-455056814.406,0.388,clear
+630,St. Joseph's Hospital Health Center,22206,2.482,-0.489,-0.033,-487390968.467,0.398,clear
+411,Rochester General Hospital,29772,2.512,-0.42,-0.007,-723069797.937,0.414,clear
+413,Strong Memorial Hospital,41259,2.35,-0.528,0.03,-1005633767.227,0.457,clear
